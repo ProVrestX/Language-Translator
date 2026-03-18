@@ -1,0 +1,8 @@
+[
+        label = "{type: %s | data: %s}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="%d"
+    ];
+

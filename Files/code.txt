@@ -1,0 +1,11 @@
+var x = 3+5;
+
+while(x-5) {
+    x -= 1;
+    test;
+}
+var y = x - 1;
+
+if(x - y) {
+    x = y;
+}

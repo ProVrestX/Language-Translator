@@ -1,0 +1,1 @@
+dot -Tsvg files/graph_1.txt > graph.svg

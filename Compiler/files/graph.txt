@@ -1,0 +1,284 @@
+digraph G {
+
+    rankdir = "TB";
+    center = true;
+
+    	elem_1S_1 [
+        label = "{type: OP | data: ;}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="1"
+    ];
+
+	elem_2L_2 [
+        label = "{type: OP | data: =}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="2"
+    ];
+
+	elem_3L_4 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="3"
+    ];
+
+	elem_2L_2 -> elem_3L_4 [label = "L"];
+	elem_3R_5 [
+        label = "{type: OP | data: add}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="3"
+    ];
+
+	elem_4L_10 [
+        label = "{type: NUM | data: 3}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_3R_5 -> elem_4L_10 [label = "L"];
+	elem_4R_11 [
+        label = "{type: NUM | data: 5}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_3R_5 -> elem_4R_11 [label = "R"];
+	elem_2L_2 -> elem_3R_5 [label = "R"];
+	elem_1S_1 -> elem_2L_2 [label = "L"];
+	elem_2R_3 [
+        label = "{type: OP | data: ;}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="2"
+    ];
+
+	elem_3L_6 [
+        label = "{type: OP | data: while}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="3"
+    ];
+
+	elem_4L_12 [
+        label = "{type: OP | data: sub}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_5L_24 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_4L_12 -> elem_5L_24 [label = "L"];
+	elem_5R_25 [
+        label = "{type: NUM | data: 5}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_4L_12 -> elem_5R_25 [label = "R"];
+	elem_3L_6 -> elem_4L_12 [label = "L"];
+	elem_4R_13 [
+        label = "{type: OP | data: ;}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_5L_26 [
+        label = "{type: OP | data: =}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_6L_52 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5L_26 -> elem_6L_52 [label = "L"];
+	elem_6R_53 [
+        label = "{type: OP | data: sub}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_7L_106 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="7"
+    ];
+
+	elem_6R_53 -> elem_7L_106 [label = "L"];
+	elem_7R_107 [
+        label = "{type: NUM | data: 1}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="7"
+    ];
+
+	elem_6R_53 -> elem_7R_107 [label = "R"];
+	elem_5L_26 -> elem_6R_53 [label = "R"];
+	elem_4R_13 -> elem_5L_26 [label = "L"];
+	elem_5R_27 [
+        label = "{type: OP | data: }",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_4R_13 -> elem_5R_27 [label = "R"];
+	elem_3L_6 -> elem_4R_13 [label = "R"];
+	elem_2R_3 -> elem_3L_6 [label = "L"];
+	elem_3R_7 [
+        label = "{type: OP | data: ;}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="3"
+    ];
+
+	elem_4L_14 [
+        label = "{type: OP | data: =}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_5L_28 [
+        label = "{type: VAR | data: y}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_4L_14 -> elem_5L_28 [label = "L"];
+	elem_5R_29 [
+        label = "{type: OP | data: sub}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_6L_58 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5R_29 -> elem_6L_58 [label = "L"];
+	elem_6R_59 [
+        label = "{type: NUM | data: 1}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5R_29 -> elem_6R_59 [label = "R"];
+	elem_4L_14 -> elem_5R_29 [label = "R"];
+	elem_3R_7 -> elem_4L_14 [label = "L"];
+	elem_4R_15 [
+        label = "{type: OP | data: if}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="4"
+    ];
+
+	elem_5L_30 [
+        label = "{type: OP | data: sub}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_6L_60 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5L_30 -> elem_6L_60 [label = "L"];
+	elem_6R_61 [
+        label = "{type: VAR | data: y}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5L_30 -> elem_6R_61 [label = "R"];
+	elem_4R_15 -> elem_5L_30 [label = "L"];
+	elem_5R_31 [
+        label = "{type: OP | data: =}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="5"
+    ];
+
+	elem_6L_62 [
+        label = "{type: VAR | data: x}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5R_31 -> elem_6L_62 [label = "L"];
+	elem_6R_63 [
+        label = "{type: VAR | data: y}",
+        shape = "Mrecord",
+        fillcolor="powderblue",
+        style=filled,
+        rank="6"
+    ];
+
+	elem_5R_31 -> elem_6R_63 [label = "R"];
+	elem_4R_15 -> elem_5R_31 [label = "R"];
+	elem_3R_7 -> elem_4R_15 [label = "R"];
+	elem_2R_3 -> elem_3R_7 [label = "R"];
+	elem_1S_1 -> elem_2R_3 [label = "R"];
+}
